@@ -8,8 +8,9 @@ body {
   min-height: 100vh;
   margin: 0;
   padding: 2rem 1.5rem;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   background: hsl(233, 47%, 7%);
   color: white;
   font: 400 0.9375rem/1.6 'Inter', sans-serif;
@@ -83,19 +84,17 @@ body {
 
 @media (min-width: 760px) {
   .card {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+    display: flex;
+    flex-direction: row-reverse;
     text-align: left;
   }
 
   .card__image {
-    grid-column: 2;
-    grid-row: 1;
+    flex: 1 1 50%;
   }
 
   .card__content {
-    grid-column: 1;
-    grid-row: 1;
+    flex: 1 1 50%;
     padding: clamp(2.5rem, 5vw, 4.5rem);
   }
 
