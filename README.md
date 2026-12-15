@@ -17,9 +17,9 @@ Prioriza la legibilidad y la adaptación a distintos tamaños; no hace falta cla
 
 ## Pistas
 
-- **Estructura:** observa qué elementos forman la tarjeta. Agrupa el texto y la imagen. Los tres datos comparten un patrón: intenta marcarlo de forma coherente.
+- **Estructura:** observa qué elementos forman la tarjeta. Agrupa el texto y la imagen. Los tres datos comparten un patrón: intenta marcarlo de forma coherente. Una opción semántica es una [lista de descripciones `<dl>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dl): cada etiqueta o concepto va en `<dt>` y su valor en `<dd>`. `<df>` no es un elemento HTML.
 - **Distribución:** en móvil, imagen y texto se apilan; en escritorio forman dos columnas. Usa Flexbox y una `@media` query cuando deje de caber cómodamente.
-- **Imagen:** hay archivos distintos para móvil y escritorio. `<picture>` permite elegir el adecuado. Para el tinte morado, investiga `mix-blend-mode` o una capa semitransparente. `overflow: hidden` puede ayudar con las esquinas redondeadas.
+- **Imagen:** hay archivos distintos para móvil y escritorio. `<picture>` permite elegir el adecuado. Para el tinte morado, consulta [`mix-blend-mode: multiply` en W3Schools](https://www.w3schools.com/cssref/pr_mix-blend-mode.php) o prueba una capa semitransparente. `overflow: hidden` puede ayudar con las esquinas redondeadas.
 - **Tipografía:** las fuentes ya se descargan, pero debes aplicar `font-family` en CSS. Compara los pesos y colores con `style-guide.md`.
 - **Espaciado:** usa `padding` dentro de la tarjeta y `gap` entre grupos de elementos. Revisa el aspecto también entre los dos tamaños de las maquetas.
 
@@ -28,4 +28,5 @@ Prioriza la legibilidad y la adaptación a distintos tamaños; no hace falta cla
 Comprueba que el contenido no se corta al ampliar el texto y que las rutas de imágenes son relativas (`./images/...`), para que funcionen en una subcarpeta. Prepárate para explicar qué regla cambia la distribución entre móvil y escritorio.
 
 [Reto original en Frontend Mentor](https://www.frontendmentor.io/challenges/stats-preview-card-component-8JqbgoU62).
+
 
