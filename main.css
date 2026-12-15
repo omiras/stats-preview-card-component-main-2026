@@ -3,3 +3,102 @@
 *::after {
   box-sizing: border-box;
 }
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 2rem 1.5rem;
+  display: grid;
+  place-items: center;
+  background: hsl(233, 47%, 7%);
+  color: white;
+  font: 400 0.9375rem/1.6 'Inter', sans-serif;
+}
+
+.card {
+  width: min(100%, 69.5rem);
+  overflow: hidden;
+  border-radius: 0.6rem;
+  background: hsl(244, 37%, 16%);
+  text-align: center;
+}
+
+.card__image {
+  display: block;
+  background: hsl(277, 64%, 61%);
+}
+
+.card__image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  mix-blend-mode: multiply;
+  opacity: 0.8;
+}
+
+.card__content {
+  padding: 2rem 1.7rem;
+}
+
+.card__title {
+  margin: 0;
+  font-size: clamp(1.7rem, 3vw, 2.25rem);
+  line-height: 1.2;
+}
+
+.card__title span { color: hsl(277, 64%, 61%); }
+
+.card__description {
+  margin: 1.5rem 0 2.5rem;
+  color: hsla(0, 0%, 100%, 0.75);
+}
+
+.card__stats {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin: 0;
+}
+
+.card__stats div {
+  display: flex;
+  flex-direction: column-reverse;
+}
+
+.card__stats dd {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.card__stats dt {
+  margin-top: 0.3rem;
+  color: hsla(0, 0%, 100%, 0.6);
+  font: 400 0.75rem/1.5 'Lexend Deca', sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (min-width: 760px) {
+  .card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    text-align: left;
+  }
+
+  .card__image {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .card__content {
+    grid-column: 1;
+    grid-row: 1;
+    padding: clamp(2.5rem, 5vw, 4.5rem);
+  }
+
+  .card__description { margin-bottom: 4rem; }
+  .card__stats { flex-direction: row; justify-content: space-between; gap: 0.8rem; }
+}
